@@ -13,3 +13,7 @@ python3 di_qrng_verifier.py
 
 ## License & Public Goods Funding
 Released under the **MIT License** as open-source DeSci & cryptographic public goods infrastructure (Gitcoin Grants / Giveth / Drips).
+
+## Public Goods Funding & Verification
+- **Giveth Verified Page:** https://giveth.io/project/di-qrng-bell-verifier-quantum-entropy-verifier
+- **Drips Protocol:** Configured via `FUNDING.json`
